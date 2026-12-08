@@ -2,6 +2,9 @@
 	path = .registry
 	url = https://github.com/r-universe-org/cran-to-git
 	branch = HEAD
+[submodule "BsplineQuantReg"]
+	path = BsplineQuantReg
+	url = https://codeberg.org/alexandreabbes/bsplinequantreg
 [submodule "BsplineQuantRegGui"]
 	path = BsplineQuantRegGui
 	url = https://github.com/cran/BsplineQuantRegGui
